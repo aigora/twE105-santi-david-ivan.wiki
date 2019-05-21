@@ -1,9 +1,9 @@
 # Wiki
 ## Introducción
 Nuestro programa consiste en un combate por turnos contra un enemigo controlado por el ordenador. El programa está organizado en varias librerías donde están almacenadas las funciones necesarias para el funcionamiento del juego.
-
 Las funciones usadas en el proyecto tienen usos muy variados, operaciones sencillas, asignación de valores (con ayuda de punteros), control de las decisiones del enemigo permitiendo a este poder desarrollar estrategias de combate a lo largo del juego además de una función que irá leyendo ficheros que servirán como ayuda al jugador durante la partida y para, de alguna manera, ambientar el combate contando una historia según avance la partida.
 
+![](https://github.com/aigora/twE105-santi-david-ivan/blob/Santi/imagenes/inform%C3%A1tica%201.PNG)
 ## Dificultad
 Esta es la primera librería que se usa en el juego. En ella podemos encontrar una función que, al ejecutar el programa, nos muestra en pantalla tres modos de juego modo fácil , normal, difícil. Cada uno de estos niveles dota tanto al jugador como al enemigo de estadísticas reguladas acorde con la dificultar elegida. Si se comienza la partida sin haber especificado una dificultad en concreto, el juego iniciará en el nivel de dificultad intermedio.
 ## Stats
