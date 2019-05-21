@@ -5,7 +5,10 @@ Las funciones usadas en el proyecto tienen usos muy variados, operaciones sencil
 
 ![](https://github.com/aigora/twE105-santi-david-ivan/blob/Santi/imagenes/inform%C3%A1tica%201.PNG)
 ## Dificultad
-Esta es la primera librería que se usa en el juego. En ella podemos encontrar una función que, al ejecutar el programa, nos muestra en pantalla tres modos de juego modo fácil , normal, difícil. Cada uno de estos niveles dota tanto al jugador como al enemigo de estadísticas reguladas acorde con la dificultar elegida. Si se comienza la partida sin haber especificado una dificultad en concreto, el juego iniciará en el nivel de dificultad intermedio.
+Al iniciar el programa aparece un menú inicial en el que podemos elegir comenzar la partida, ajustar la dificultad o salir del programa. Una vez elegido la opcion de ajuste de dificultad se abre la primera librería que se usa en el juego. En ella podemos encontrar una función que, al ejecutar el programa, nos muestra en pantalla tres modos de juego modo fácil , normal, difícil. Cada uno de estos niveles dota tanto al jugador como al enemigo de estadísticas reguladas acorde con la dificultar elegida. Si se comienza la partida sin haber especificado una dificultad en concreto, el juego iniciará en el nivel de dificultad intermedio.
+
+![](https://github.com/aigora/twE105-santi-david-ivan/blob/Santi/imagenes/informatica%202.PNG)
+
 ## Stats
 Una vez se ha decido empezar el juego se abre la librería stats compuesta por menú en el cual el jugador puede ver el valor de sus estadísticas básicas en función a la dificultad elegida y modificar algunos de sus atributos (ataque, salud, curación, evasión y defensa). Con ayuda de punteros con el propósito de asignar valores, el jugador puede canjear 10 "puntos" para aumentar 5 unidades el atributo que se desee (50 unidades en caso de la salud) y así permitir que cada vez que se juegue se pueda elegir una estrategia distinta para intentar derrotar al enemigo.
 ## Jugador
