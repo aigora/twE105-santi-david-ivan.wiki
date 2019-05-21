@@ -10,7 +10,7 @@ Al iniciar el programa aparece un menú inicial en el que podemos elegir comenza
 ![](https://github.com/aigora/twE105-santi-david-ivan/blob/Santi/imagenes/informatica%2017.PNG)
 ## Stats
 Una vez se ha decido empezar el juego se abre la librería stats compuesta por menú en el cual el jugador puede ver el valor de sus estadísticas básicas en función a la dificultad elegida y modificar algunos de sus atributos (ataque, salud, curación, evasión y defensa). Con ayuda de punteros con el propósito de asignar valores, el jugador puede canjear 10 "puntos" para aumentar 5 unidades el atributo que se desee (50 unidades en caso de la salud) y así permitir que cada vez que se juegue se pueda elegir una estrategia distinta para intentar derrotar al enemigo.
-
+![](https://github.com/aigora/twE105-santi-david-ivan/blob/Santi/imagenes/informatica%203.PNG)
 
 ## Jugador
 Como jugador tu objetivo es derrotar al enemigo antes de que él acabe contigo. Para ello dispones de la posibilidad, en primer lugar, de personalizar tus estadísticas de combate antes de la partida además de disponer de una pequeña ventaja al ser tuyo el primer turno de la partida. Durante tus turnos dispondrás de 5 opciones para elegir. Podrás atacar, curarte, modificar tus atributos (aumentar el ataque, aumentar la curación, aumentar la evasión o aumentar la defensa), ver tus tanto tus estadísticas como las del enemigo o rendirte. Tanto las opciones de ataque, curación y los modificadores están regulados por funciones, que mediante la obtención de un valor aleatorio positivo acotado por un valor máximo, dañarán al enemigo (en caso del ataque), aumentarán la salud del jugador (en caso de la curación) o añadirán dicho valor al atributo que se quiera mejorar (en caso de los modificadores).  
