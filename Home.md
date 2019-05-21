@@ -24,3 +24,7 @@ Las funciones incluidas en la librería del enemigo son análogas a las del juga
 La librería "partida" sostiene las bases del juego ya que usa las librerías del enemigo y del jugador haciéndola transversal a todas las demás librerías porque en ella se encuentran las funciones responsables de el sistema de turnos, como realizar las acciones además de la inteligencia artificial del enemigo (código visible en la imagen). En ella se encuentra la toma de decisiones del jugador y del enemigo así como las narrativas y los 3 posibles finales.
 
 Hemos puesto un gran esfuerzo en este trabajo y esperamos que sea de vuestro agrado.
+
+
+
+Este comentario queda fuera de la wiki pero queríamos aclarar que nuestro diagrama de flujo no muestra al 100% nuestro programa, hemos cogido los bucles y sentencias condicionales mas destacados del programa para que no se haga pesado a la vista ni muy extenso pero quedan muchos condicionales con funciones muy específicas dentro del programa que no se muestran en el flujo. Creemos que hacer el flujo de manera general señalando las acciones mas importantes y las medianamente importantes dejando en un segundo plano aquellas que solo influyen en una pequeña acción y además, algunas de ellas ni siquiera se ejecutan durante un juego normal porque simplemente no se dio el caso en esa partida. Un ejemplo de ello serían todos los "if" que tiene el enemigo por si acaso se da una determinada situación para que el sea capaz de lidiar con ella.
